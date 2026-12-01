@@ -1,0 +1,48 @@
+# CPI-U, U.S. city average, all items, annual average, 1982-84 = 100.
+# Source: U.S. Bureau of Labor Statistics, series CUUR0000SA0.
+# The 2025 value is PROVISIONAL and should be replaced with the published
+# annual average before any external use. Replace this whole file with a
+# fresh BLS download to re-base the study; nothing in the code hard-codes
+# these numbers.
+year,cpi_u
+1985,107.600
+1986,109.600
+1987,113.600
+1988,118.300
+1989,124.000
+1990,130.700
+1991,136.200
+1992,140.300
+1993,144.500
+1994,148.200
+1995,152.400
+1996,156.900
+1997,160.500
+1998,163.000
+1999,166.600
+2000,172.200
+2001,177.100
+2002,179.900
+2003,184.000
+2004,188.900
+2005,195.300
+2006,201.600
+2007,207.342
+2008,215.303
+2009,214.537
+2010,218.056
+2011,224.939
+2012,229.594
+2013,232.957
+2014,236.736
+2015,237.017
+2016,240.007
+2017,245.120
+2018,251.107
+2019,255.657
+2020,258.811
+2021,270.970
+2022,292.655
+2023,304.702
+2024,313.689
+2025,323.100
